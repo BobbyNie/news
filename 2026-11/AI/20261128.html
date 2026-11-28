@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-11-28 AI 日报</title>
+  <style>
+    :root { --paper:#f6f8fb; --ink:#111827; --muted:#667085; --line:#d9e2ef; --surface:#fff; --accent:#2563eb; --accent-2:#0891b2; --warning-bg:#fff7ed; --warning-line:#f59e0b; color-scheme:light; }
+    * { box-sizing:border-box; }
+    html { -webkit-text-size-adjust:100%; }
+    body { margin:0 auto; max-width: 760px; min-height:100vh; padding:0 18px 44px; background:linear-gradient(180deg,#eaf1ff 0,rgba(234,241,255,0) 360px),repeating-linear-gradient(90deg,rgba(17,24,39,.035) 0,rgba(17,24,39,.035) 1px,transparent 1px,transparent 44px),var(--paper); color:var(--ink); font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC",sans-serif; font-size:16px; line-height:1.68; }
+    .hero-ai { margin:0 -18px; padding:28px 18px 18px; background:#0f172a; color:#f8fafc; border-bottom:4px solid var(--accent-2); }
+    .eyebrow { margin:0 0 12px; color:#93c5fd; font-size:.74rem; font-weight:800; letter-spacing:.12em; }
+    h1 { margin:0; font-size:clamp(1.78rem,8vw,2.4rem); line-height:1.12; }
+    .lead { margin:12px 0 0; color:#dbeafe; }
+    .meta-grid { display:grid; gap:6px; margin-top:16px; color:#dbeafe; font-size:.93rem; }
+    section { padding:26px 0 0; margin:0; border-top:1px solid var(--line); }
+    h2 { margin:0 0 14px; font-size:1.25rem; line-height:1.24; }
+    h2::after { content:""; display:block; width:44px; height:3px; margin-top:8px; background:var(--accent); border-radius:999px; }
+    h3 { margin:20px 0 8px; color:#1f2937; font-size:1.02rem; line-height:1.35; }
+    p { margin:.65rem 0; }
+    ul { padding-left:1.18rem; }
+    li { margin:.62rem 0; }
+    a { color:#1d4ed8; font-weight:650; text-decoration:none; border-bottom:1px solid rgba(37,99,235,.28); }
+    code { padding:.12rem .3rem; border-radius:5px; background:#eef2f7; color:#334155; font-size:.92em; }
+    .meta { color:var(--muted); font-size:.93rem; }
+    .top-list { list-style:none; padding:0; margin:0; counter-reset:topitem; display:grid; gap:12px; }
+    .news-card { counter-increment:topitem; position:relative; margin:0; padding:14px 14px 14px 54px; border:1px solid #d7e3f8; border-radius:8px; background:rgba(255,255,255,.92); box-shadow:0 10px 26px rgba(15,23,42,.06); }
+    .news-card::before { content:counter(topitem); position:absolute; left:14px; top:14px; width:28px; height:28px; display:grid; place-items:center; border-radius:7px; background:#dbeafe; color:#1d4ed8; font-weight:850; font-variant-numeric:tabular-nums; }
+    .tag { display:inline-flex; min-height:24px; padding:.1rem .48rem; border-radius:999px; background:#e0f2fe; color:#075985; font-size:.75rem; font-weight:750; }
+    .table-wrap { width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    table { width:100%; border-collapse:collapse; min-width:560px; font-size:.9rem; margin:14px 0 8px; }
+    th,td { border:1px solid var(--line); padding:.66rem .72rem; text-align:left; vertical-align:top; background:var(--surface); }
+    th { background:#eef4ff; color:#1e3a8a; font-weight:800; }
+    .company-card { border:1px solid var(--line); border-radius:8px; background:var(--surface); padding:14px; margin:10px 0; }
+    .warn { margin:16px 0 0; padding:.85rem 1rem; border-left:4px solid var(--warning-line); border-radius:0 8px 8px 0; background:var(--warning-bg); color:#7c2d12; }
+    .reader-controls { margin:16px 0 0; padding:12px; border:1px solid var(--line); border-radius:8px; background:rgba(255,255,255,.94); }
+    .reader-actions { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .reader-controls button,.reader-controls select,.reader-controls input { min-height:40px; border:1px solid #c7d2fe; border-radius:7px; background:#fff; color:#1f2937; font:inherit; }
+    .reader-controls button { padding:0 .72rem; font-weight:750; }
+    .reader-controls select,.reader-controls input { padding:0 .5rem; max-width:100%; }
+    .reader-settings-toggle { width:40px; padding:0; display:grid; place-items:center; font-size:1rem; }
+    .reader-settings { border:0; padding:0; background:transparent; }
+    .reader-settings::backdrop { background:rgba(15,23,42,.38); }
+    .reader-settings-panel { width:min(360px,calc(100vw - 24px)); padding:14px; border:1px solid var(--line); border-radius:10px; background:var(--surface); box-shadow:0 22px 60px rgba(15,23,42,.28); }
+    .reader-settings-head { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:10px; }
+    .reader-settings-grid { display:grid; gap:10px; }
+    .reader-settings-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .reader-settings-note,.reader-status { color:var(--muted); font-size:.9rem; }
+    @media (min-width:760px) { body { padding:0 28px 58px; } .hero-ai { margin-inline:-28px; padding:42px 28px 24px; } }
+  </style>
+</head>
+<body class="report report-ai">
+  <header class="hero hero-ai">
+    <p class="eyebrow">AI DAILY BRIEF</p>
+    <h1>2026-11-28 AI 日报</h1>
+    <p class="lead">聚焦科学模型、Agent 执行层、开发者工具、企业治理与金融业 AI 应用。</p>
+    <div class="meta-grid"><span>生成时间：2026-11-28 11:56（澳门时间）</span><span>采集窗口：2026-11-26 11:56 ~ 2026-11-28 11:56（澳门时间 UTC+8）</span></div>
+  </header>
+  <div class="reader-controls" data-reader-controls>
+    <div class="reader-actions">
+      <button type="button" data-reader-start>朗读</button>
+      <button type="button" data-reader-pause>暂停</button>
+      <button type="button" data-reader-resume>继续</button>
+      <button type="button" data-reader-stop>停止</button>
+      <label>语速 <select data-reader-rate><option value="0.8">0.8x</option><option value="1" selected>1.0x</option><option value="1.2">1.2x</option></select></label>
+      <button type="button" class="reader-settings-toggle" data-reader-settings-open aria-label="设置" title="设置">⚙</button>
+    </div>
+    <dialog class="reader-settings" data-reader-settings aria-label="朗读设置">
+      <div class="reader-settings-panel">
+        <div class="reader-settings-head"><strong>朗读设置</strong><button type="button" data-reader-settings-close aria-label="关闭">×</button></div>
+        <div class="reader-settings-grid">
+          <label>Google TTS Key <input type="password" data-google-tts-key autocomplete="off" placeholder="可选，本机保存"></label>
+          <label>Google 音色 <select data-google-tts-voice><option value="cmn-CN-Wavenet-A" selected>cmn-CN-Wavenet-A</option><option value="cmn-CN-Wavenet-B">cmn-CN-Wavenet-B</option><option value="cmn-CN-Wavenet-C">cmn-CN-Wavenet-C</option><option value="cmn-CN-Wavenet-D">cmn-CN-Wavenet-D</option></select></label>
+        </div>
+        <div class="reader-settings-actions"><button type="button" data-google-tts-save>保存 Key</button><button type="button" data-google-tts-clear>清除 Key</button></div>
+        <p class="reader-settings-note">API key 只保存在本机 <code>localStorage</code>，请在 Google Cloud 限制 Text-to-Speech API 与 HTTP referrer。</p>
+      </div>
+    </dialog>
+    <p class="reader-status" data-reader-status>可使用浏览器语音朗读本文；若保存 Google TTS key，会优先使用 Google 云端普通话朗读。</p>
+  </div>
+  <section id="window"><h2>更新时间与数据窗口</h2><p class="meta">生成时间：2026-11-28 11:56（澳门时间）｜采集窗口：2026-11-26 11:56 ~ 2026-11-28 11:56（澳门时间 UTC+8）</p><p>本期主线是 AI 从回答能力进入可验证工作流。OpenAI 展示蛋白质设计实验。Google Workspace 把操作推向 CLI 和 Agent 执行层。GitHub 把代码审查计费推向组织级治理。</p></section>
+  <section id="top"><h2>今日最重要的 5 条</h2><ol class="top-list">
+    <li class="news-card"><span class="tag">研究</span><h3>GPT-6 模型展示蛋白质设计能力。</h3><p><strong>事实：</strong>OpenAI 页面称模型使用推理和代码设计蛋白质结构与序列，并报告五个靶点的实验室结合证据。</p><p><strong>影响：</strong>科学 AI 的价值开始依赖结构设计、序列生成和实验验证的闭环。</p><p><strong>状态：</strong>研究结果，仍需外部复现。</p><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">OpenAI 原文</a></li>
+    <li class="news-card"><span class="tag">Agent 工具</span><h3>Google Workspace CLI 把企业操作放入命令行。</h3><p><strong>事实：</strong>Google Workspace Blog 在 2026-11-27 发布 CLI 产品公告。</p><p><strong>影响：</strong>企业 Agent 可以连接脚本、命令行和 Workspace 操作。权限、审计、凭据和回滚会成为部署条件。</p><p><strong>状态：</strong>官方产品公告，需继续确认区域和权限边界。</p><a href="https://workspace.google.com/blog/product-announcements/introducing-google-workspace-cli">Google Workspace Blog</a></li>
+    <li class="news-card"><span class="tag">开发者工具</span><h3>Copilot Code Review 的默认计费将转向组织。</h3><p><strong>事实：</strong>GitHub 说从 2026-12-30 起，没有保存其他选择时，代码审查将向拥有仓库的组织计费。</p><p><strong>影响：</strong>AI 开发工具采用进入预算、AI Credits 和仓库治理阶段。</p><p><strong>状态：</strong>规则变更，不代表代码质量已经改善。</p><a href="https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/">GitHub Changelog</a></li>
+    <li class="news-card"><span class="tag">企业采用</span><h3>AI 产品的管理面正在变得和模型面同样重要。</h3><p><strong>事实：</strong>CLI 执行权限和代码审查计费都直接影响企业流程。</p><p><strong>影响：</strong>采购团队需要把权限、日志、成本和责任人放入同一控制面。</p><p><strong>状态：</strong>行业趋势判断，依据两个官方产品更新。</p><a href="https://workspace.google.com/blog/product-announcements/introducing-google-workspace-cli">Workspace</a> · <a href="https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/">GitHub</a></li>
+    <li class="news-card"><span class="tag">金融 AI</span><h3>本窗口未确认新的银行一手 AI 应用公告。</h3><p><strong>事实：</strong>已检查 DBS、HSBC、Bank of America、JPMorgan 和 BIS 相关来源。</p><p><strong>影响：</strong>不能用股价、利率或 IPO 信息填充金融业 AI 专栏。</p><p><strong>状态：</strong>来源缺口，继续跟踪客户服务、反欺诈、财富管理、信贷和监管科技。</p><a href="https://www.dbs.com/artificial-intelligence-machine-learning/artificial-intelligence/ethical-and-responsible-ai-in-banking.html">DBS AI 来源</a></li>
+  </ol></section>
+  <section id="details"><h2>分主题详情</h2><h3>1. 科学模型需要实验闭环</h3><p>OpenAI 页面给出模型设计蛋白质结构和序列的实验结果。报告不把实验室结合证据写成临床效果。后续重点是复现、实验成本、专业审核和责任边界。</p><h3>2. Agent 执行层扩大权限风险</h3><p>Workspace CLI 的价值在于把企业操作接入可执行工具。企业需要定义最小权限、凭据生命周期、审计日志和失败回滚。自然语言接口不能替代访问控制。</p><h3>3. 开发者工具进入成本治理</h3><p>Copilot Code Review 的计费变化说明 AI 工具已进入组织财务流程。团队需要知道哪个组织、哪个仓库和哪个 AI Credits 账户承担成本。</p></section>
+  <section id="companies"><h2>公司与项目跟踪表</h2><div class="table-wrap"><table><thead><tr><th>公司 / 项目</th><th>窗口内信号</th><th>当前判断</th><th>来源</th></tr></thead><tbody><tr><td>OpenAI</td><td>GPT-6 蛋白质设计实验。</td><td>科学任务能力继续向外部实验延伸。</td><td><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">官方</a></td></tr><tr><td>Google Workspace</td><td>CLI 产品公告。</td><td>企业 Agent 的执行、权限和审计需要同步建设。</td><td><a href="https://workspace.google.com/blog/product-announcements/introducing-google-workspace-cli">官方</a></td></tr><tr><td>GitHub Copilot</td><td>Code Review 默认组织计费。</td><td>采购和成本控制成为采用条件。</td><td><a href="https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/">官方</a></td></tr></tbody></table></div></section>
+  <section id="finance-ai-applications"><h2>金融业 AI 应用专栏（银行优先）</h2><p><strong>本窗口没有确认新的银行一手 AI 应用公告。</strong>已检查银行客户服务、财富管理、反欺诈、信贷、内部开发者工具、监管科技和模型治理来源。本文不使用宏观、利率、股价、指数或 IPO 资料补位。</p><p>继续跟踪的基线来源包括 DBS 的负责任 AI 页面、Bank of America Erica、HSBC Wealth Intelligence 和 JPMorgan AI 采用资料。它们用于来源覆盖，不代表本窗口新增事件。</p><p><a href="https://www.dbs.com/artificial-intelligence-machine-learning/artificial-intelligence/ethical-and-responsible-ai-in-banking.html">DBS</a> · <a href="https://info.bankofamerica.com/en/digital-banking/erica">Bank of America Erica</a> · <a href="https://www.privatebanking.hsbc.com/media-releases-and-news/hsbc-deploys-wealth-intelligence/">HSBC Wealth Intelligence</a> · <a href="https://www.jpmorganchase.com/about/technology/news/jpmc-evident-25">JPMorgan AI</a></p><div class="warn">没有可验证新增时，保留来源缺口。下一轮优先核对银行新服务、反欺诈模型、信贷审批和 AI 治理公告。</div></section>
+  <section id="risks"><h2>风险与不确定性</h2><ul><li>蛋白质设计研究不是临床验证，也不是医疗监管批准。</li><li>CLI 和 Agent 工具可能扩大权限、凭据和数据外泄风险。</li><li>组织级计费会改变预算归属，但不等于工具质量改善。</li><li>金融业 AI 本窗口缺少新的一手公告，不能用其他市场材料替代。</li></ul></section>
+  <section id="next"><h2>明日继续跟踪</h2><ul><li>OpenAI 研究是否提供更多可复现实验数据和外部验证。</li><li>Google Workspace CLI 的可用区域、权限模型、MCP 或 Agent 集成说明。</li><li>GitHub 组织计费切换前的 AI Credits、账单锁和成员计费选项。</li><li>银行、支付和监管科技机构是否发布新的 AI 落地公告。</li></ul></section>
+  <section id="coverage"><h2>来源覆盖与缺口</h2><p><strong>已覆盖：</strong>OpenAI、Google Workspace Blog、GitHub Changelog、DBS、Bank of America、HSBC、JPMorgan、BIS 来源入口。</p><p><strong>缺口：</strong>部分企业博客使用动态渲染。未使用无法验证的社媒帖文。金融业 AI 本窗口没有确认新的银行一手公告。</p><p>工作文件：<code>tmp/AI/20261128/</code>（00 来源重检 · 01 原始发现 · 02 排序 · 03 草稿）。</p></section>
+  <script src="../../assets/report-reader.js" defer></script>
+</body>
+</html>
