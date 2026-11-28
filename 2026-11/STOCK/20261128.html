@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-11-28 股市日报</title>
+  <style>
+    :root { --paper:#f7f4ec; --ink:#29251f; --muted:#746e63; --line:#d9d0bd; --surface:#fffdf8; --accent:#8b5e34; --accent-2:#355c7d; --warning-bg:#fff7ed; --warning-line:#f59e0b; color-scheme:light; }
+    * { box-sizing:border-box; }
+    html { -webkit-text-size-adjust:100%; }
+    body { margin:0 auto; max-width: 780px; min-height:100vh; padding:0 18px 44px; background:linear-gradient(180deg,#f0e6d3 0,rgba(240,230,211,0) 360px),repeating-linear-gradient(90deg,rgba(41,37,31,.035) 0,rgba(41,37,31,.035) 1px,transparent 1px,transparent 44px),var(--paper); color:var(--ink); font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC",sans-serif; font-size:16px; line-height:1.68; }
+    .hero-stock { margin:0 -18px; padding:28px 18px 18px; background:#2d2a26; color:#fffdf8; border-bottom:4px solid var(--accent); }
+    .eyebrow { margin:0 0 12px; color:#f2c38b; font-size:.74rem; font-weight:800; letter-spacing:.12em; }
+    h1 { margin:0; font-size:clamp(1.78rem,8vw,2.4rem); line-height:1.12; }
+    .lead { margin:12px 0 0; color:#f6ead7; }
+    .market-strip { display:grid; gap:6px; margin-top:16px; color:#f6ead7; font-size:.93rem; }
+    section { padding:26px 0 0; margin:0; border-top:1px solid var(--line); }
+    h2 { margin:0 0 14px; font-size:1.25rem; line-height:1.24; }
+    h2::after { content:""; display:block; width:44px; height:3px; margin-top:8px; background:var(--accent); border-radius:999px; }
+    h3 { margin:20px 0 8px; font-size:1.02rem; line-height:1.35; }
+    p { margin:.65rem 0; }
+    ul { padding-left:1.18rem; }
+    li { margin:.62rem 0; }
+    a { color:#7a4f29; font-weight:650; text-decoration:none; border-bottom:1px solid rgba(139,94,52,.28); }
+    code { padding:.12rem .3rem; border-radius:5px; background:#eee8dc; color:#51483d; font-size:.92em; }
+    .meta { color:var(--muted); font-size:.93rem; }
+    .top-list { list-style:none; padding:0; margin:0; counter-reset:topitem; display:grid; gap:12px; }
+    .market-card { counter-increment:topitem; position:relative; margin:0; padding:14px 14px 14px 54px; border:1px solid #dfd4c2; border-radius:8px; background:rgba(255,253,248,.94); box-shadow:0 10px 26px rgba(82,62,40,.06); }
+    .market-card::before { content:counter(topitem); position:absolute; left:14px; top:14px; width:28px; height:28px; display:grid; place-items:center; border-radius:7px; background:#f0dfc6; color:#7a4f29; font-weight:850; font-variant-numeric:tabular-nums; }
+    .tag { display:inline-flex; min-height:24px; padding:.1rem .48rem; border-radius:999px; background:#f2e5d4; color:#70451f; font-size:.75rem; font-weight:750; }
+    .table-wrap { width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    table { width:100%; border-collapse:collapse; min-width:560px; font-size:.9rem; margin:14px 0 8px; }
+    th,td { border:1px solid var(--line); padding:.66rem .72rem; text-align:left; vertical-align:top; background:var(--surface); }
+    th { background:#efe6d5; color:#5e4025; font-weight:800; }
+    .change-up { color:#0f766e; font-weight:800; }
+    .change-down { color:#b42318; font-weight:800; }
+    .focus-box { margin:14px 0 0; padding:16px; border:1px solid #c7d2fe; border-radius:8px; background:#f8fbff; }
+    .warn { margin:16px 0 0; padding:.85rem 1rem; border-left:4px solid var(--warning-line); border-radius:0 8px 8px 0; background:var(--warning-bg); color:#7c2d12; }
+    .reader-controls { margin:16px 0 0; padding:12px; border:1px solid var(--line); border-radius:8px; background:rgba(255,253,248,.94); }
+    .reader-actions { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .reader-controls button,.reader-controls select,.reader-controls input { min-height:40px; border:1px solid #cbbf9f; border-radius:7px; background:#fff; color:#1f2937; font:inherit; }
+    .reader-controls button { padding:0 .72rem; font-weight:750; }
+    .reader-controls select,.reader-controls input { padding:0 .5rem; max-width:100%; }
+    .reader-settings-toggle { width:40px; padding:0; display:grid; place-items:center; font-size:1rem; }
+    .reader-settings { border:0; padding:0; background:transparent; }
+    .reader-settings::backdrop { background:rgba(15,23,42,.38); }
+    .reader-settings-panel { width:min(360px,calc(100vw - 24px)); padding:14px; border:1px solid var(--line); border-radius:10px; background:var(--surface); box-shadow:0 22px 60px rgba(15,23,42,.28); }
+    .reader-settings-head { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:10px; }
+    .reader-settings-grid { display:grid; gap:10px; }
+    .reader-settings-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .reader-settings-note,.reader-status { color:var(--muted); font-size:.9rem; }
+    @media (min-width:760px) { body { padding:0 28px 58px; } .hero-stock { margin-inline:-28px; padding:42px 28px 24px; } }
+  </style>
+</head>
+<body class="report report-stock">
+  <header class="hero hero-stock">
+    <p class="eyebrow">MARKET DAILY BRIEF</p>
+    <h1>2026-11-28 股市日报</h1>
+    <p class="lead">美股、港股、近期 IPO、AI IPO、财报与监管风险。</p>
+    <div class="market-strip"><span>生成时间：2026-11-28 11:56（澳门时间）</span><span>采集窗口：2026-11-26 11:56 ~ 2026-11-28 11:56（澳门时间 UTC+8）</span></div>
+  </header>
+  <div class="reader-controls" data-reader-controls>
+    <div class="reader-actions">
+      <button type="button" data-reader-start>朗读</button>
+      <button type="button" data-reader-pause>暂停</button>
+      <button type="button" data-reader-resume>继续</button>
+      <button type="button" data-reader-stop>停止</button>
+      <label>语速 <select data-reader-rate><option value="0.8">0.8x</option><option value="1" selected>1.0x</option><option value="1.2">1.2x</option></select></label>
+      <button type="button" class="reader-settings-toggle" data-reader-settings-open aria-label="设置" title="设置">⚙</button>
+    </div>
+    <dialog class="reader-settings" data-reader-settings aria-label="朗读设置">
+      <div class="reader-settings-panel">
+        <div class="reader-settings-head"><strong>朗读设置</strong><button type="button" data-reader-settings-close aria-label="关闭">×</button></div>
+        <div class="reader-settings-grid">
+          <label>Google TTS Key <input type="password" data-google-tts-key autocomplete="off" placeholder="可选，本机保存"></label>
+          <label>Google 音色 <select data-google-tts-voice><option value="cmn-CN-Wavenet-A" selected>cmn-CN-Wavenet-A</option><option value="cmn-CN-Wavenet-B">cmn-CN-Wavenet-B</option><option value="cmn-CN-Wavenet-C">cmn-CN-Wavenet-C</option><option value="cmn-CN-Wavenet-D">cmn-CN-Wavenet-D</option></select></label>
+        </div>
+        <div class="reader-settings-actions"><button type="button" data-google-tts-save>保存 Key</button><button type="button" data-google-tts-clear>清除 Key</button></div>
+        <p class="reader-settings-note">API key 只保存在本机 <code>localStorage</code>，请在 Google Cloud 限制 Text-to-Speech API 与 HTTP referrer。</p>
+      </div>
+    </dialog>
+    <p class="reader-status" data-reader-status>可使用浏览器语音朗读本文；若保存 Google TTS key，会优先使用 Google 云端普通话朗读。</p>
+  </div>
+  <section id="window"><h2>更新时间与数据窗口</h2><p class="meta">生成时间：2026-11-28 11:56（澳门时间）｜采集窗口：2026-11-26 11:56 ~ 2026-11-28 11:56（澳门时间 UTC+8）</p><p>2026-11-27 是感恩节后的美股短交易日。本文使用 2026-11-27 美东收市历史行情，并用交易所和指数官网作为入口核对。港股使用 2026-11-27 收市记录。</p></section>
+  <section id="top"><h2>今日最重要的 5 条</h2><ol class="top-list">
+    <li class="market-card"><span class="tag">美股</span><br><strong>三大指数在短交易日上涨。</strong><p class="quote-line">S&amp;P 500 <span class="price">7,297.49</span>，<span class="change-up">+1.60%</span>；纳斯达克 <span class="price">24,129.50</span>，<span class="change-up">+2.31%</span>；道琼斯 <span class="price">50,774.94</span>，<span class="change-up">+1.18%</span>。</p><p>数据时间：2026-11-27 美东收市。短交易日的成交结构可能放大价格变化。</p><a href="https://finance.yahoo.com/quote/%5EGSPC/history/">Yahoo Finance 历史行情</a> · <a href="https://www.nyse.com/trade/hours-calendars">NYSE 日历</a></li>
+    <li class="market-card"><span class="tag">港股</span><br><strong>恒生指数收于 22,694.77 点。</strong><p class="quote-line">较 2026-11-26 的 <span class="price">22,226.88</span> 上涨 <span class="change-up">+2.11%</span>。</p><p>数据时间：2026-11-27 港股收市。需要继续观察成交额和科技板块广度。</p><a href="https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsi">恒生指数官网</a></li>
+    <li class="market-card"><span class="tag">AI IPO</span><br><strong>Anthropic 公开市场价格高于发行价。</strong><p>官方 IPO close 页面确认 Class A 发行价为每股 83 美元。历史行情显示 ANT 在 2026-11-27 收于 <span class="price">91.88 美元</span>，较 2026-11-25 收盘价 <span class="price">82.79 美元</span>上涨 <span class="change-up">+10.98%</span>。</p><p>这只股票仍需观察流通量、锁定期、承销安排和盈利路径。</p><a href="https://www.anthropic.com/news/ipo-close">Anthropic 官方</a> · <a href="https://finance.yahoo.com/quote/ANT/history/">ANT 历史行情</a></li>
+    <li class="market-card"><span class="tag">港股科技</span><br><strong>腾讯 0700 收于 352.00 港元。</strong><p class="quote-line">较 2026-11-26 的 <span class="price">341.00 港元</span>上涨 <span class="change-up">+3.23%</span>。</p><p>这是市场表现事实，不构成投资建议。继续跟踪成交量、公司公告和板块广度。</p><a href="https://finance.yahoo.com/quote/0700.HK/history/">腾讯历史行情</a></li>
+    <li class="market-card"><span class="tag">HKEX IPO</span><br><strong>先通医药 9941 仍缺少完整最终条款核对。</strong><p>招股章程披露 6,561,000 股 H 股、最高发售价 68 港元和 52 至 68 港元的指示性区间。最终发行价、上市状态和近期流通数据需要最新公告确认。</p><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600011.pdf">HKEX 招股章程</a></li>
+  </ol></section>
+  <section id="us"><h2>美股重点</h2><div class="table-wrap"><table><thead><tr><th>市场</th><th>2026-11-27 收市</th><th>较前一记录</th><th>需要继续跟踪</th></tr></thead><tbody><tr><td>S&amp;P 500</td><td class="price">7,297.49</td><td class="change-up">+1.60%</td><td>短交易日后的成交量和市场广度。</td></tr><tr><td>纳斯达克综合</td><td class="price">24,129.50</td><td class="change-up">+2.31%</td><td>AI 成长股和半导体板块持续性。</td></tr><tr><td>道琼斯工业平均</td><td class="price">50,774.94</td><td class="change-up">+1.18%</td><td>节后完整交易日的价格发现。</td></tr><tr><td>Anthropic ANT</td><td class="price">91.88 美元</td><td class="change-up">+10.98%</td><td>流通量、锁定期和盈利路径。</td></tr></tbody></table></div><p class="meta">指数和个股数据时间：2026-11-27 美东收市。来源：Yahoo Finance 历史行情。</p></section>
+  <section id="hk"><h2>港股重点</h2><div class="table-wrap"><table><thead><tr><th>市场</th><th>2026-11-27 收市</th><th>较前一记录</th><th>需要继续跟踪</th></tr></thead><tbody><tr><td>恒生指数</td><td class="price">22,694.77</td><td class="change-up">+2.11%</td><td>成交额、科技板块广度和持续性。</td></tr><tr><td>腾讯 0700</td><td class="price">352.00 港元</td><td class="change-up">+3.23%</td><td>成交量、公司公告和 AI 业务进展。</td></tr><tr><td>先通医药 9941</td><td>发行文件待补齐</td><td>信息不足</td><td>最终发行价、上市状态和流动性。</td></tr></tbody></table></div><p class="meta">恒生指数官网为官方动态入口。数值使用历史行情交叉核对。</p></section>
+  <section id="recent-ipos"><h2>港股和美股近期 IPO 专栏</h2><h3>近期已上市或已完成公开市场阶段</h3><div class="company-card"><p><strong>Anthropic</strong>｜美股｜关注等级：<strong>谨慎关注</strong></p><p>官方页面确认 1,127,000,000 股 Class A 以每股 83 美元发行，并完成承销商额外配售。2026-11-27 历史收盘价为 91.88 美元。业务质量和行业景气具有观察价值，但早期价格、流通量、锁定期、承销安排、盈利路径和大股东持仓仍有不确定性。</p><p><a href="https://www.anthropic.com/news/ipo-close">官方 IPO close</a> · <a href="https://finance.yahoo.com/quote/ANT/history/">历史行情</a></p></div><h3>已递表或有公开发行文件</h3><div class="company-card"><p><strong>北京先通国际医药科技（9941）</strong>｜港交所｜关注等级：<strong>信息不足</strong></p><p>HKEX 招股章程披露全球发售 6,561,000 股 H 股，最高发售价 68 港元，指示性区间 52 至 68 港元。业务质量、财务质量、估值条款、行业景气、基石或战略投资者、流通量、锁定期、临床、监管和诉讼风险仍需结合最终公告核对。</p><p><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600011.pdf">HKEX 招股章程</a></p></div><p class="warn">本专栏只提供事实、关注等级和继续跟踪项。不提供买入、卖出、目标价或确定收益判断。</p></section>
+  <section id="unicorns"><h2>AI 独角兽 / IPO</h2><ul><li>Anthropic 是本窗口最明确的 AI 独角兽公开市场事件。</li><li>官方披露还包括向 AMD、Broadcom、Google、Micron、Microsoft、NVIDIA 和 TSMC Partners 出售 Class N。</li><li>IPO 完成、公开交易初期表现和长期商业兑现不是同一事件。</li></ul><a href="https://www.anthropic.com/news/ipo-close">查看 Anthropic 官方披露</a></section>
+  <section id="earnings"><h2>财报与指引</h2><p>本窗口没有确认足够可靠的新财报或指引数据，能够覆盖主要美股和港股公司。本文不使用未经核验的终端截图补齐该栏目。</p></section>
+  <section id="risks"><h2>监管与风险</h2><ul><li>美股短交易日可能降低成交量，单日上涨不能代表完整交易周趋势。</li><li>IPO 初期价格受流通量、锁定期、承销安排和早期持仓影响。</li><li>创新药 IPO 需要继续核对临床、监管、商业化和现金消耗风险。</li><li>SEC 搜索页和部分动态市场页面存在访问限制。报告列出缺口，不把缺口写成事实。</li></ul></section>
+  <section id="event-focus"><h2>事件驱动股票专题：AI IPO 与科技风险偏好</h2><div class="focus-box"><p><strong>事件链：</strong>美股短交易日三大指数上涨。Anthropic 收盘价高于发行价。恒生指数和腾讯同步上涨。</p><p><strong>可能影响：</strong>市场可能重新评估 AI 成长股和港股科技资产的风险偏好。短交易日成交结构会降低单日信号的稳定性。</p><p><strong>继续跟踪：</strong>节后完整交易日的成交量、Anthropic 流通量和锁定期、腾讯公告、恒生科技板块广度，以及 9941 的最终 IPO 条款。</p></div></section>
+  <section id="next"><h2>明日继续跟踪</h2><ul><li>美股节后完整交易日的成交量和市场广度。</li><li>Anthropic 公开披露、流通量、锁定期和价格波动。</li><li>恒生指数、腾讯和港股科技板块的持续性。</li><li>先通医药 9941 的最终发行价、上市状态和后续公告。</li><li>本窗口没有覆盖的新财报、监管或诉讼事件。</li></ul></section>
+  <section id="coverage"><h2>来源覆盖与缺口</h2><p><strong>已覆盖：</strong>Yahoo Finance 历史行情、NYSE 日历、恒生指数官网、Anthropic 官方、HKEX 披露易和 SEC 入口。</p><p><strong>缺口：</strong>SEC 搜索页存在访问限制；恒生指数页面为动态内容；先通医药的最终发行价、上市状态和近期成交表现需要继续用 HKEX 最新公告核对。</p><p>工作文件：<code>tmp/STOCK/20261128/</code>（00 来源重检 · 01 原始发现 · 02 排序 · 03 草稿）。</p></section>
+  <script src="../../assets/report-reader.js" defer></script>
+</body>
+</html>
