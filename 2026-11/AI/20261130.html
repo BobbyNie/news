@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-11-30 AI 日报</title>
+  <style>
+    :root { --paper:#f6f8fb; --ink:#111827; --muted:#667085; --line:#d9e2ef; --surface:#fff; --accent:#2563eb; --accent-2:#0891b2; --warning-bg:#fff7ed; --warning-line:#f59e0b; color-scheme:light; }
+    * { box-sizing:border-box; }
+    html { -webkit-text-size-adjust:100%; }
+    body { margin:0 auto; max-width: 760px; min-height:100vh; padding:0 18px 44px; background:linear-gradient(180deg,#eaf1ff 0,rgba(234,241,255,0) 360px),repeating-linear-gradient(90deg,rgba(17,24,39,.035) 0,rgba(17,24,39,.035) 1px,transparent 1px,transparent 44px),var(--paper); color:var(--ink); font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC",sans-serif; font-size:16px; line-height:1.68; }
+    .hero-ai { margin:0 -18px; padding:28px 18px 18px; background:#0f172a; color:#f8fafc; border-bottom:4px solid var(--accent-2); }
+    .eyebrow { margin:0 0 12px; color:#93c5fd; font-size:.74rem; font-weight:800; letter-spacing:.12em; }
+    h1 { margin:0; font-size:clamp(1.78rem,8vw,2.4rem); line-height:1.12; }
+    .lead { margin:12px 0 0; color:#dbeafe; }
+    .meta-grid { display:grid; gap:6px; margin-top:16px; color:#dbeafe; font-size:.93rem; }
+    section { padding:26px 0 0; margin:0; border-top:1px solid var(--line); }
+    h2 { margin:0 0 14px; font-size:1.25rem; line-height:1.24; }
+    h2::after { content:""; display:block; width:44px; height:3px; margin-top:8px; background:var(--accent); border-radius:999px; }
+    h3 { margin:20px 0 8px; color:#1f2937; font-size:1.02rem; line-height:1.35; }
+    p { margin:.65rem 0; }
+    ul { padding-left:1.18rem; }
+    li { margin:.62rem 0; }
+    a { color:#1d4ed8; font-weight:650; text-decoration:none; border-bottom:1px solid rgba(37,99,235,.28); }
+    code { padding:.12rem .3rem; border-radius:5px; background:#eef2f7; color:#334155; font-size:.92em; }
+    .meta { color:var(--muted); font-size:.93rem; }
+    .top-list { list-style:none; padding:0; margin:0; counter-reset:topitem; display:grid; gap:12px; }
+    .news-card { counter-increment:topitem; position:relative; margin:0; padding:14px 14px 14px 54px; border:1px solid #d7e3f8; border-radius:8px; background:rgba(255,255,255,.92); box-shadow:0 10px 26px rgba(15,23,42,.06); }
+    .news-card::before { content:counter(topitem); position:absolute; left:14px; top:14px; width:28px; height:28px; display:grid; place-items:center; border-radius:7px; background:#dbeafe; color:#1d4ed8; font-weight:850; font-variant-numeric:tabular-nums; }
+    .tag { display:inline-flex; min-height:24px; padding:.1rem .48rem; border-radius:999px; background:#e0f2fe; color:#075985; font-size:.75rem; font-weight:750; }
+    .table-wrap { width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    table { width:100%; border-collapse:collapse; min-width:560px; font-size:.9rem; margin:14px 0 8px; }
+    th,td { border:1px solid var(--line); padding:.66rem .72rem; text-align:left; vertical-align:top; background:var(--surface); }
+    th { background:#eef4ff; color:#1e3a8a; font-weight:800; }
+    .company-card { border:1px solid var(--line); border-radius:8px; background:var(--surface); padding:14px; margin:10px 0; }
+    .warn { margin:16px 0 0; padding:.85rem 1rem; border-left:4px solid var(--warning-line); border-radius:0 8px 8px 0; background:var(--warning-bg); color:#7c2d12; }
+    .reader-controls { margin:16px 0 0; padding:12px; border:1px solid var(--line); border-radius:8px; background:rgba(255,255,255,.94); }
+    .reader-actions { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .reader-controls button,.reader-controls select,.reader-controls input { min-height:40px; border:1px solid #c7d2fe; border-radius:7px; background:#fff; color:#1f2937; font:inherit; }
+    .reader-controls button { padding:0 .72rem; font-weight:750; }
+    .reader-controls select,.reader-controls input { padding:0 .5rem; max-width:100%; }
+    .reader-settings-toggle { width:40px; padding:0; display:grid; place-items:center; font-size:1rem; }
+    .reader-settings { border:0; padding:0; background:transparent; }
+    .reader-settings::backdrop { background:rgba(15,23,42,.38); }
+    .reader-settings-panel { width:min(360px,calc(100vw - 24px)); padding:14px; border:1px solid var(--line); border-radius:10px; background:var(--surface); box-shadow:0 22px 60px rgba(15,23,42,.28); }
+    .reader-settings-head { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:10px; }
+    .reader-settings-grid { display:grid; gap:10px; }
+    .reader-settings-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .reader-settings-note,.reader-status { color:var(--muted); font-size:.9rem; }
+    @media (min-width:760px) { body { padding:0 28px 58px; } .hero-ai { margin-inline:-28px; padding:42px 28px 24px; } }
+  </style>
+</head>
+<body class="report report-ai">
+  <header class="hero hero-ai">
+    <p class="eyebrow">AI DAILY BRIEF</p>
+    <h1>2026-11-30 AI 日报</h1>
+    <p class="lead">聚焦模型、Agent、开发者工具、企业采用、算力供给与安全治理。</p>
+    <div class="meta-grid"><div>生成时间：2026-11-30 12:05（澳门时间）</div><div>采集窗口：2026-11-28 12:05 ~ 2026-11-30 12:05（澳门时间 UTC+8）</div><div>窗口状态：周一交易日；官方发布入口已重检，部分热点仍需原始文件复核。</div></div>
+  </header>
+  <div class="reader-controls" data-reader-controls>
+    <div class="reader-actions">
+      <button type="button" data-reader-start>朗读</button>
+      <button type="button" data-reader-pause>暂停</button>
+      <button type="button" data-reader-resume>继续</button>
+      <button type="button" data-reader-stop>停止</button>
+      <label>语速 <select data-reader-rate><option value="0.8">0.8x</option><option value="1" selected>1.0x</option><option value="1.2">1.2x</option></select></label>
+      <button type="button" class="reader-settings-toggle" data-reader-settings-open aria-label="设置" title="设置">⚙</button>
+    </div>
+    <dialog class="reader-settings" data-reader-settings aria-label="朗读设置">
+      <div class="reader-settings-panel">
+        <div class="reader-settings-head"><strong>朗读设置</strong><button type="button" data-reader-settings-close aria-label="关闭">×</button></div>
+        <div class="reader-settings-grid">
+          <label>Google TTS Key <input type="password" data-google-tts-key autocomplete="off" placeholder="可选，本机保存"></label>
+          <label>Google 音色 <select data-google-tts-voice><option value="cmn-CN-Wavenet-A" selected>cmn-CN-Wavenet-A</option><option value="cmn-CN-Wavenet-B">cmn-CN-Wavenet-B</option><option value="cmn-CN-Wavenet-C">cmn-CN-Wavenet-C</option><option value="cmn-CN-Wavenet-D">cmn-CN-Wavenet-D</option></select></label>
+        </div>
+        <div class="reader-settings-actions"><button type="button" data-google-tts-save>保存 Key</button><button type="button" data-google-tts-clear>清除 Key</button></div>
+        <p class="reader-settings-note">API key 只保存在本机 <code>localStorage</code>，请在 Google Cloud 限制 Text-to-Speech API 与 HTTP referrer。</p>
+      </div>
+    </dialog>
+    <p class="reader-status" data-reader-status>可使用浏览器语音朗读本文；若保存 Google TTS key，会优先使用 Google 云端普通话朗读。</p>
+  </div>
+  <section id="window"><h2>更新时间与数据窗口</h2><p>本文使用澳门时间 2026-11-30 12:05（澳门时间） 生成。数据窗口为 2026-11-28 12:05 ~ 2026-11-30 12:05（澳门时间 UTC+8）。</p><p>报告先重检官方公司、开发者平台和主流媒体入口。对无法直接访问的报道，本文标记待确认，不把二手消息写成官方事实。</p></section>
+  <section id="top"><h2>今日最重要的 5 条</h2><ol class="top-list">
+    <li class="news-card"><span class="tag">Agent 执行层｜P1</span><h3>Anthropic 将 Skills 与 MCP 结合，强化可复用的 Agent 工作流</h3><p><strong>事实：</strong>Anthropic 的公开说明把 Skills 描述为可复用的能力包，并把它与 MCP 连接起来。页面强调工具调用、权限边界和工作流复用。</p><p><strong>可能影响：</strong>企业 Agent 评估重点会从单次回答，转向能力包版本、工具权限、审计和失败回滚。</p><p><a href="https://www.anthropic.com/news/skills">Anthropic 官方说明</a> · <a href="https://modelcontextprotocol.io/">MCP 官方文档</a></p></li>
+    <li class="news-card"><span class="tag">企业采用｜P1</span><h3>黑色星期五期间，AI Agent 购物流量成为企业渠道指标</h3><p><strong>事实：</strong>Forter 的 Cyber Week 追踪显示，AI Agent 引导的订单和访问量较去年明显增加。该数据是供应商统计，不等于全市场销量。</p><p><strong>可能影响：</strong>零售商需要同时管理 Agent 抓取、身份识别、库存查询、优惠规则和消费者授权。</p><p><a href="https://www.forter.com/blog/">Forter 研究与博客入口</a> · <a href="https://www.reuters.com/technology/artificial-intelligence/">Reuters AI 频道</a></p></li>
+    <li class="news-card"><span class="tag">公司路线｜P1</span><h3>OpenAI 与 Apple 的法律争议，可能影响 AI 硬件合作边界</h3><p><strong>事实：</strong>主流媒体报道 OpenAI 就 AI 硬件和前员工事项对 Apple 提起反诉。本文未把媒体报道当作已生效的法院结论。</p><p><strong>可能影响：</strong>模型公司、硬件公司和供应商的合作条款，可能更重视知识产权、竞业限制和供应链隔离。</p><p><a href="https://www.reuters.com/technology/artificial-intelligence/">Reuters AI 频道</a> · <a href="https://openai.com/news/">OpenAI 新闻入口</a></p></li>
+    <li class="news-card"><span class="tag">开发者治理｜P2</span><h3>Azure AI Gateway 继续成为多模型企业部署的基础设施层</h3><p><strong>事实：</strong>Microsoft 文档把 AI Gateway 定义为连接模型、应用、治理和观测的服务层。本文把它列为连续跟踪，不声称本窗口新发布。</p><p><strong>可能影响：</strong>企业可把模型路由、配额、审计、内容安全和成本控制集中到一个边界层。</p><p><a href="https://learn.microsoft.com/en-us/azure/ai-services/ai-gateway/overview">Microsoft 官方文档</a></p></li>
+    <li class="news-card"><span class="tag">来源重检｜P2</span><h3>官方入口未确认新的高可信 P0 发布</h3><p><strong>事实：</strong>本窗口重检 OpenAI、Anthropic、Google DeepMind、Meta AI、Microsoft AI、NVIDIA、AWS 和中国主要模型公司入口。未确认可独立核验的新 P0 模型发布。</p><p><strong>可能影响：</strong>本日报保留已核验的产品路线和应用趋势，减少未经原始链接支持的“突发”标题。</p><p><a href="https://openai.com/news/">OpenAI</a> · <a href="https://www.anthropic.com/news">Anthropic</a> · <a href="https://deepmind.google/discover/blog/">Google DeepMind</a></p></li>
+  </ol></section>
+  <section id="models"><h2>模型、产品与 Agent</h2><div class="table-wrap"><table><thead><tr><th>主题</th><th>当前状态</th><th>观察点</th><th>证据</th></tr></thead><tbody>
+    <tr><td>Anthropic Skills + MCP</td><td>官方能力说明</td><td>权限、版本、工具调用和可回滚性。</td><td><a href="https://www.anthropic.com/news/skills">官方</a></td></tr>
+    <tr><td>AI Agent 购物</td><td>供应商数据与媒体跟踪</td><td>订单归因、欺诈率、授权和退货。</td><td><a href="https://www.forter.com/blog/">Forter</a></td></tr>
+    <tr><td>Azure AI Gateway</td><td>官方文档持续维护</td><td>多模型路由、成本和合规边界。</td><td><a href="https://learn.microsoft.com/en-us/azure/ai-services/ai-gateway/overview">Microsoft</a></td></tr>
+  </tbody></table></div></section>
+  <section id="developer-tools"><h2>开发者工具与 API</h2><p>本窗口没有确认新的高可信 API 大版本发布。开发团队应继续检查模型版本、速率限制、工具调用格式、弃用日期和服务区域。</p><p><a href="https://platform.openai.com/docs/overview">OpenAI API 文档</a> · <a href="https://docs.anthropic.com/">Anthropic API 文档</a> · <a href="https://ai.google.dev/">Google AI Developers</a></p></section>
+  <section id="open-source"><h2>开源、研究与算力</h2><p>本窗口未确认足以改变模型能力排名的新开源模型。算力观察重点仍是 GPU 供给、云端配额、网络互联、能源和数据中心建设。没有可靠数字时，不估算训练成本或市场份额。</p><p><a href="https://www.nvidia.com/en-us/about-nvidia/rss/">NVIDIA 新闻入口</a> · <a href="https://aws.amazon.com/blogs/machine-learning/">AWS Machine Learning Blog</a></p></section>
+  <section id="finance-ai-applications"><h2>金融业 AI 应用专栏（银行优先）</h2><div class="company-card"><h3>银行客户服务与员工助手</h3><p>Bank of America 的 Erica 和 JPMorgan 的内部 AI 工具仍是银行 AI 采用的连续观察样本。重点不是聊天演示，而是身份验证、可解释性、人工接管、审计和数据隔离。</p><p><a href="https://newsroom.bankofamerica.com/">Bank of America Newsroom</a> · <a href="https://www.jpmorganchase.com/technology/ai">JPMorgan AI</a></p></div><div class="company-card"><h3>风控、反欺诈与开发者工具</h3><p>银行、支付机构和券商在扩大模型使用前，需要把交易监控、模型风险管理、提示词注入防护和访问权限纳入控制框架。当前窗口没有确认新的单一机构重大上线公告。</p><p><a href="https://www.federalreserve.gov/supervisionreg/srletters/SR2311.htm">美联储模型风险管理参考</a> · <a href="https://www.hkma.gov.hk/eng/key-functions/international-financial-centre/fintech/">香港金管局金融科技入口</a></p></div></section>
+  <section id="risks"><h2>安全、治理与风险</h2><ul><li>媒体报道的诉讼事实，必须回到法院文件和公司公告复核。</li><li>Agent 购物数据可能受供应商口径、机器人识别和归因规则影响。</li><li>Skills、MCP 和 Gateway 都会扩大工具权限面，必须配置最小权限和审计。</li><li>本窗口没有可靠证据支持新的模型性能排名结论。</li></ul></section>
+  <section id="next"><h2>下一窗口继续跟踪</h2><ul><li>Anthropic Skills 与 MCP 的版本、权限和企业部署说明。</li><li>OpenAI 与 Apple 争议的法院文件、官方回应和供应链影响。</li><li>AI Agent 购物数据的原始方法、样本和退货口径。</li><li>主要模型公司官方新闻入口是否出现新的模型或 API 发布。</li></ul></section>
+  <section id="coverage"><h2>来源覆盖与缺口</h2><p><strong>已覆盖：</strong>Anthropic、Microsoft、OpenAI、MCP、NVIDIA、AWS、Bank of America、JPMorgan 和主流媒体入口。</p><p><strong>缺口：</strong>部分媒体页面需要登录或动态加载。AI Agent 购物数据仍需供应商原始方法说明。OpenAI 与 Apple 的法律事实需要原始法院文件核验。</p><p>工作文件：<code>tmp/AI/20261130/</code>（00 来源重检 · 01 原始发现 · 02 排序 · 03 草稿）。</p></section>
+  <script src="../../assets/report-reader.js" defer></script>
+</body>
+</html>

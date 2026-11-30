@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-11-30 股市日报</title>
+  <style>
+    :root { --paper:#f7f4ec; --ink:#29251f; --muted:#746e63; --line:#d9d0bd; --surface:#fffdf8; --accent:#8b5e34; --accent-2:#355c7d; --warning-bg:#fff7ed; --warning-line:#f59e0b; color-scheme:light; }
+    * { box-sizing:border-box; }
+    html { -webkit-text-size-adjust:100%; }
+    body { margin:0 auto; max-width: 780px; min-height:100vh; padding:0 18px 44px; background:linear-gradient(180deg,#f0e6d3 0,rgba(240,230,211,0) 360px),repeating-linear-gradient(90deg,rgba(41,37,31,.035) 0,rgba(41,37,31,.035) 1px,transparent 1px,transparent 44px),var(--paper); color:var(--ink); font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC",sans-serif; font-size:16px; line-height:1.68; }
+    .hero-stock { margin:0 -18px; padding:28px 18px 18px; background:#2d2a26; color:#fffdf8; border-bottom:4px solid var(--accent); }
+    .eyebrow { margin:0 0 12px; color:#f2c38b; font-size:.74rem; font-weight:800; letter-spacing:.12em; }
+    h1 { margin:0; font-size:clamp(1.78rem,8vw,2.4rem); line-height:1.12; }
+    .lead { margin:12px 0 0; color:#f6ead7; }
+    .market-strip { display:grid; gap:6px; margin-top:16px; color:#f6ead7; font-size:.93rem; }
+    section { padding:26px 0 0; margin:0; border-top:1px solid var(--line); }
+    h2 { margin:0 0 14px; font-size:1.25rem; line-height:1.24; }
+    h2::after { content:""; display:block; width:44px; height:3px; margin-top:8px; background:var(--accent); border-radius:999px; }
+    h3 { margin:20px 0 8px; font-size:1.02rem; line-height:1.35; }
+    p { margin:.65rem 0; }
+    ul { padding-left:1.18rem; }
+    li { margin:.62rem 0; }
+    a { color:#7a4f29; font-weight:650; text-decoration:none; border-bottom:1px solid rgba(139,94,52,.28); }
+    code { padding:.12rem .3rem; border-radius:5px; background:#eee8dc; color:#51483d; font-size:.92em; }
+    .meta { color:var(--muted); font-size:.93rem; }
+    .top-list { list-style:none; padding:0; margin:0; counter-reset:topitem; display:grid; gap:12px; }
+    .market-card { counter-increment:topitem; position:relative; margin:0; padding:14px 14px 14px 54px; border:1px solid #dfd4c2; border-radius:8px; background:rgba(255,253,248,.94); box-shadow:0 10px 26px rgba(82,62,40,.06); }
+    .market-card::before { content:counter(topitem); position:absolute; left:14px; top:14px; width:28px; height:28px; display:grid; place-items:center; border-radius:7px; background:#f0dfc6; color:#7a4f29; font-weight:850; font-variant-numeric:tabular-nums; }
+    .tag { display:inline-flex; min-height:24px; padding:.1rem .48rem; border-radius:999px; background:#f2e5d4; color:#70451f; font-size:.75rem; font-weight:750; }
+    .table-wrap { width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    table { width:100%; border-collapse:collapse; min-width:560px; font-size:.9rem; margin:14px 0 8px; }
+    th,td { border:1px solid var(--line); padding:.66rem .72rem; text-align:left; vertical-align:top; background:var(--surface); }
+    th { background:#efe6d5; color:#5e4025; font-weight:800; }
+    .change-up { color:#0f766e; font-weight:800; }
+    .change-down { color:#b42318; font-weight:800; }
+    .focus-box { margin:14px 0 0; padding:16px; border:1px solid #c7d2fe; border-radius:8px; background:#f8fbff; }
+    .warn { margin:16px 0 0; padding:.85rem 1rem; border-left:4px solid var(--warning-line); border-radius:0 8px 8px 0; background:var(--warning-bg); color:#7c2d12; }
+    .reader-controls { margin:16px 0 0; padding:12px; border:1px solid var(--line); border-radius:8px; background:rgba(255,253,248,.94); }
+    .reader-actions { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .reader-controls button,.reader-controls select,.reader-controls input { min-height:40px; border:1px solid #cbbf9f; border-radius:7px; background:#fff; color:#1f2937; font:inherit; }
+    .reader-controls button { padding:0 .72rem; font-weight:750; }
+    .reader-controls select,.reader-controls input { padding:0 .5rem; max-width:100%; }
+    .reader-settings-toggle { width:40px; padding:0; display:grid; place-items:center; font-size:1rem; }
+    .reader-settings { border:0; padding:0; background:transparent; }
+    .reader-settings::backdrop { background:rgba(15,23,42,.38); }
+    .reader-settings-panel { width:min(360px,calc(100vw - 24px)); padding:14px; border:1px solid var(--line); border-radius:10px; background:var(--surface); box-shadow:0 22px 60px rgba(15,23,42,.28); }
+    .reader-settings-head { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:10px; }
+    .reader-settings-grid { display:grid; gap:10px; }
+    .reader-settings-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .reader-settings-note,.reader-status { color:var(--muted); font-size:.9rem; }
+    @media (min-width:760px) { body { padding:0 28px 58px; } .hero-stock { margin-inline:-28px; padding:42px 28px 24px; } }
+  </style>
+</head>
+<body class="report report-stock">
+  <header class="hero hero-stock">
+    <p class="eyebrow">MARKET DAILY BRIEF</p>
+    <h1>2026-11-30 股市日报</h1>
+    <p class="lead">美股、港股、近期 IPO、财报、监管风险与事件驱动主题。</p>
+    <div class="market-strip"><div>生成时间：2026-11-30 12:05（澳门时间）</div><div>采集窗口：2026-11-28 12:05 ~ 2026-11-30 12:05（澳门时间 UTC+8）</div><div>市场日历：澳门时间周一；港股为交易时段，美股使用 11 月 27 日上一交易日收盘。</div></div>
+  </header>
+  <div class="reader-controls" data-reader-controls>
+    <div class="reader-actions">
+      <button type="button" data-reader-start>朗读</button>
+      <button type="button" data-reader-pause>暂停</button>
+      <button type="button" data-reader-resume>继续</button>
+      <button type="button" data-reader-stop>停止</button>
+      <label>语速 <select data-reader-rate><option value="0.8">0.8x</option><option value="1" selected>1.0x</option><option value="1.2">1.2x</option></select></label>
+      <button type="button" class="reader-settings-toggle" data-reader-settings-open aria-label="设置" title="设置">⚙</button>
+    </div>
+    <dialog class="reader-settings" data-reader-settings aria-label="朗读设置">
+      <div class="reader-settings-panel">
+        <div class="reader-settings-head"><strong>朗读设置</strong><button type="button" data-reader-settings-close aria-label="关闭">×</button></div>
+        <div class="reader-settings-grid">
+          <label>Google TTS Key <input type="password" data-google-tts-key autocomplete="off" placeholder="可选，本机保存"></label>
+          <label>Google 音色 <select data-google-tts-voice><option value="cmn-CN-Wavenet-A" selected>cmn-CN-Wavenet-A</option><option value="cmn-CN-Wavenet-B">cmn-CN-Wavenet-B</option><option value="cmn-CN-Wavenet-C">cmn-CN-Wavenet-C</option><option value="cmn-CN-Wavenet-D">cmn-CN-Wavenet-D</option></select></label>
+        </div>
+        <div class="reader-settings-actions"><button type="button" data-google-tts-save>保存 Key</button><button type="button" data-google-tts-clear>清除 Key</button></div>
+        <p class="reader-settings-note">API key 只保存在本机 <code>localStorage</code>，请在 Google Cloud 限制 Text-to-Speech API 与 HTTP referrer。</p>
+      </div>
+    </dialog>
+    <p class="reader-status" data-reader-status>可使用浏览器语音朗读本文；若保存 Google TTS key，会优先使用 Google 云端普通话朗读。</p>
+  </div>
+  <section id="window"><h2>更新时间与数据窗口</h2><p>本文使用澳门时间 2026-11-30 12:05（澳门时间） 生成。美股部分使用 2026-11-27 上一交易日收盘；港股部分使用 2026-11-30 上午公开行情页面，收盘数据仍需复核。</p><p>本文不提供买入、卖出、目标价或确定收益判断。</p></section>
+  <section id="top"><h2>今日最重要的 5 条</h2><ol class="top-list">
+    <li class="market-card"><span class="tag">美股｜P1</span><h3>美股上一交易日上涨，周度风险偏好明显回升</h3><p><strong>事实：</strong>公开市场页面显示，11 月 27 日标普 500、纳斯达克和小盘股指数均上涨；多个市场摘要把该周列为近期强势周。11 月 27 日为美国感恩节后的短交易日。</p><p><strong>可能影响：</strong>短交易日流动性较低。下一完整交易日的成交额、市场广度和领涨板块更重要。</p><p><a href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/">S&amp;P Dow Jones Indices</a> · <a href="https://www.nasdaq.com/market-activity">Nasdaq Market Activity</a></p></li>
+    <li class="market-card"><span class="tag">港股｜P1</span><h3>恒生科技板块在周一早段走强，成交量和持续性仍需确认</h3><p><strong>事实：</strong>11 月 30 日上午公开行情摘要显示，恒生指数约 22,808 点、上涨约 0.5%，恒生科技指数涨幅高于大盘。该数据是盘中快照，不是最终收盘。</p><p><strong>可能影响：</strong>科技股上涨需要用成交额、板块广度和午后持续性验证。</p><p><a href="https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsi">恒生指数公司</a> · <a href="https://www.etnet.com.hk/www/tc/stocks/market/index.php">ET Net 市场页</a></p></li>
+    <li class="market-card"><span class="tag">港股 IPO｜P1</span><h3>Microintelligence Technology Group 的香港 IPO 进入近期申购观察窗口</h3><p><strong>事实：</strong>港交所文件显示，该公司已提交上市文件，文件列出的预计上市日为 2026-12-04。最终定价、配售结果、基石投资者和上市后流通安排仍需以最新公告为准。</p><p><strong>可能影响：</strong>近期新股定价可观察市场对科技硬件和 AI 供应链公司的风险承受度。</p><p><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/1123/2026112300007.pdf">HKEX 招股文件</a> · <a href="https://www1.hkexnews.hk/app/appindex.html">HKEX 新申请人</a></p></li>
+    <li class="market-card"><span class="tag">事件驱动｜P1</span><h3>OpenAI 与 Apple 的法律争议，带来 AI 硬件和供应链观察点</h3><p><strong>事实：</strong>主流媒体报道 OpenAI 对 Apple 提起反诉。该事件仍需结合法院文件、公司公告和供应商披露确认。</p><p><strong>可能影响：</strong>Apple、AI 硬件合作方和相关供应链可能面对知识产权、人才流动和合作边界的不确定性。</p><p><a href="https://www.reuters.com/technology/artificial-intelligence/">Reuters AI 频道</a> · <a href="https://www.apple.com/newsroom/">Apple Newsroom</a></p></li>
+    <li class="market-card"><span class="tag">财报与监管｜P2</span><h3>今日重点是验证上涨质量，不是追踪单一股票目标价</h3><p><strong>事实：</strong>本窗口没有确认足以改变美股或港股行业排序的新财报、重大监管处罚或交易所规则变化。</p><p><strong>可能影响：</strong>在新信息不足时，成交量、盈利指引和监管文件比社交媒体热点更重要。</p><p><a href="https://www.sec.gov/edgar/search/">SEC EDGAR</a> · <a href="https://www.hkexnews.hk/index.htm">HKEXnews</a></p></li>
+  </ol></section>
+  <section id="us"><h2>美股重点</h2><div class="table-wrap"><table><thead><tr><th>对象</th><th>状态</th><th>关注点</th><th>来源</th></tr></thead><tbody><tr><td>S&amp;P 500</td><td><span class="change-up">上一交易日上涨</span></td><td>成交额、市场广度和行业轮动。</td><td><a href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/">官方指数页</a></td></tr><tr><td>Nasdaq</td><td><span class="change-up">上一交易日上涨</span></td><td>大型科技股与软件股持续性。</td><td><a href="https://www.nasdaq.com/market-activity">Nasdaq</a></td></tr><tr><td>AI 硬件链</td><td>事件与估值并存</td><td>资本开支、订单能见度、供应链和监管。</td><td><a href="https://www.sec.gov/edgar/search/">SEC</a></td></tr></tbody></table></div></section>
+  <section id="hk"><h2>港股重点</h2><div class="table-wrap"><table><thead><tr><th>对象</th><th>盘中状态</th><th>继续跟踪</th><th>来源</th></tr></thead><tbody><tr><td>恒生指数</td><td><span class="change-up">约 22,808 点，盘中约 +0.5%</span></td><td>收盘确认、成交额和金融股广度。</td><td><a href="https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsi">官方</a></td></tr><tr><td>恒生科技指数</td><td><span class="change-up">盘中涨幅高于大盘</span></td><td>互联网、硬件和医药板块是否同步。</td><td><a href="https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hstech">官方</a></td></tr><tr><td>腾讯 0700</td><td>科技股观察样本</td><td>AI 产品进展、回购、成交量和公司公告。</td><td><a href="https://www.tencent.com/en-us/investors.html">投资者关系</a></td></tr></tbody></table></div></section>
+  <section id="recent-ipos"><h2>港股和美股近期 IPO 专栏</h2><h3>近期已上市 IPO</h3><div class="company-card"><p><strong>本窗口没有完成充分核验的美股或港股近期已上市候选。</strong></p><p>已检查 HKEX 新申请人入口、HKEXnews、SEC EDGAR 和主要市场摘要。没有把缺少发行价、上市日期、流通量或锁定期的对象写成已验证候选。</p><p>关注等级：<strong>信息不足</strong>。下一窗口继续复核新股名单和首日披露。</p><p><a href="https://www1.hkexnews.hk/app/appindex.html">HKEX 新申请人</a> · <a href="https://www.sec.gov/edgar/search/">SEC EDGAR</a></p></div><h3>即将 IPO / 已递表 / 已提交注册文件</h3><div class="company-card"><p><strong>Microintelligence Technology Group Limited</strong>｜港股｜预计上市日：2026-12-04｜关注等级：<strong>谨慎关注</strong></p><p>业务质量：需要继续核对客户集中度和产品周期。财务质量：需要核对收入、毛利、现金流和研发投入。估值与发行条款：以最终定价和配售公告为准。行业景气：受科技硬件与 AI 供应链资本开支影响。基石或战略投资者、流通量、锁定期、监管与诉讼风险仍需逐项复核。</p><p><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/1123/2026112300007.pdf">HKEX 招股文件</a> · <a href="https://www1.hkexnews.hk/app/appindex.html">HKEX 新申请人</a></p></div><p class="warn">本专栏只提供事实、关注等级和继续跟踪项。不提供买入、卖出、目标价或确定收益判断。</p></section>
+  <section id="unicorns"><h2>AI 独角兽 / IPO</h2><p>AI 公司的公开市场估值仍是高波动观察主题。当前窗口没有完成 Anthropic 或其他 AI 独角兽 IPO 条款的独立核验，因此不列出估值和目标价。</p><p>继续检查公司公告、SEC 文件、承销商文件、流通量和锁定期。</p></section>
+  <section id="earnings"><h2>财报与指引</h2><p>本窗口未确认新的主要美股或港股财报、指引或重大经营披露。下一交易日继续检查公司 IR、SEC EDGAR 和 HKEXnews。</p></section>
+  <section id="risks"><h2>监管与风险</h2><ul><li>11 月 27 日为美国短交易日，成交量可能低于完整交易日。</li><li>港股盘中数据不是最终收盘，不能单独确认趋势。</li><li>IPO 关注等级不等于买入、卖出或收益判断。</li><li>AI 硬件主题同时受资本开支、供应链、知识产权和监管风险影响。</li></ul></section>
+  <section id="event-focus"><h2>事件驱动股票专题：AI 硬件合作与港股 IPO</h2><div class="focus-box"><p><strong>事件链：</strong>OpenAI 与 Apple 的法律争议，叠加 AI Agent 和硬件供应链主题；Microintelligence Technology Group 进入香港 IPO 近期申购观察窗口。</p><p><strong>可能影响：</strong>市场可能重新评估 AI 硬件合作的知识产权边界，以及科技供应链新股的风险定价。</p><p><strong>继续跟踪：</strong>法院文件、公司公告、供应商披露、最终 IPO 价格、配售结果、基石投资者、锁定期和首日流动性。</p></div></section>
+  <section id="next"><h2>明日继续跟踪</h2><ul><li>美股下一完整交易日的成交量、市场广度和科技股持续性。</li><li>恒生指数与恒生科技指数的收盘、成交额和板块广度。</li><li>Microintelligence Technology Group 的最终条款和上市公告。</li><li>OpenAI 与 Apple 争议的法院文件和官方回应。</li><li>SEC EDGAR、HKEXnews 和公司 IR 的新文件。</li></ul></section>
+  <section id="coverage"><h2>来源覆盖与缺口</h2><p><strong>已覆盖：</strong>恒生指数公司、Nasdaq、S&amp;P Dow Jones Indices、HKEXnews、SEC EDGAR、公司 IR 和主流媒体入口。</p><p><strong>缺口：</strong>港股数据为盘中快照。部分动态行情页面需要登录或脚本加载。OpenAI 与 Apple 的法律事实、IPO 最终条款和首日流通安排仍需原始文件确认。</p><p>工作文件：<code>tmp/STOCK/20261130/</code>（00 来源重检 · 01 原始发现 · 02 排序 · 03 草稿）。</p></section>
+  <script src="../../assets/report-reader.js" defer></script>
+</body>
+</html>
