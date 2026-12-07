@@ -1,0 +1,28 @@
+# 排序条目 — 股市日报 2026-12-07
+
+## P0 — 网络安全事件可能改变 IPO 时间表
+
+事件：Reuters 转引报道称 WHI 网络攻击影响 IPO 计划。
+为什么重要：网络事件可能改变定价、披露、审计和投资者沟通节奏。
+可能影响：需等待公司文件确认是否延期、修改注册文件或改变发行条款。
+证据：[Reuters 条目](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUzRsNUZ5eFhqNk1weUpHTkhUYXZ3ME9fZUREdFV4M3ZFM0lxM2x5ekthQndJNmI4NUxPNk5YWFJDUExZVmotZjVOLXVwbkF2QUNianZ2R1BZaWN1YTA3XzNmYkMzTTk1VmhNWmRvVEIzaUwzWFcyWVdTMFQ2aGpHNUg3bWpmU20yUVJ5M3NaMDBqM0o0NXhLRjRTSmRuY0J4bHprUmlWaTJqZWE1WkJEU3I3SE1WRmM4T1VMb0tMbW9ieGdoRXgtOHZwVHR2azY0ZkFB?oc=5)。
+
+## P1 — SpaceX 上市后供需与锁定期成为重点
+
+事件：媒体报道 SpaceX 上市首日大幅上涨；另有报道指 180 日锁定期在 12 月 8 日附近到期。
+为什么重要：上市首日价格、成交量和后续可售股份供给需要分开核验。
+可能影响：短期波动可能由供给和情绪驱动，不等于基本面结论。
+证据：[上市首日报道](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaEU0MUxrV1SbzE4SXoxYVRTMTN6M0pqVFBLUHFLcXBvUnpJS3VVbW1ubnhuOW13Nmk0UHJxUnotSUthcTBEUnN3M2N4V2trWGlpalg0WHphSG1hOFNTSzdHdWtiZS0ydjdkSkU5R3M2MkkzY25XNENETllaQ3BaN1N3NUg1UGFobmp3N05yWWdFdXBJNGV0eFN3S1k4NzJPRkhhNnV5dA?oc=5)。
+
+## P1 — 港股新股首日表现需要回到招股书和配售结果
+
+事件：袁记食品被报道首日开盘上涨约 3%；SSI New Material 被报道完成香港 IPO 募资。
+为什么重要：首日价格不能替代业务质量、发行条款和流通量分析。
+可能影响：继续核验公开发售比例、基石投资者、锁定安排和首日成交。
+证据：[袁记食品条目](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUjRVeTBtOG51WG1JeTdiQ21BWkJvSlZiMGVNc0M0Ympzc01Ia0NwdGtkYVczMHYzTWFWUV9OckhxdGMwaDVxM2k1S3FQMXJiaU0wU1RfWWs2b3F1bExadzVzYklPZEFnc1B3cFZXcWNwci0wVGhEY2tpSWJPLWVsN05XeWp5Zy1sWS0xQmJXZkQxTzg2MlJXc2lxdG5zR2ZxU1RLQUVYeDhYbFRYYTc5WFNSd3VZeFJwb0sxajRwbUJQSnVOZWM1dk5XaDduT29idTNZQk83Zkg1RjNST0paTw?oc=5)、[SSI New Material 条目](https://news.google.com/rss/articles/CBMipgFBVV95cUxNdEE5YnAwZWdxR2dUMFpESHhidEtMVldNdV9qYlZTV0JBZEJtQkozMTY0bzQ3QUpjbmY1LS1MeHRvcUhSMU5ZRm9oWmZwNklWZmlBOTUyYmRrbmRhUG55dmx2OXh0ZUNZWkpLQ1lXTVJ5c0cwaXNlT2k4alcyOVJ3aEdSX1lwQ2psTjkydnJKWXM0YW5uX0tDZ080LTdtWkdYUzViU3R3?oc=5)。
+
+## P2 — 锁定期到期带来供给观察
+
+事件：Bloomberg 关注摩尔线程 IPO 锁定期到期后的股票表现。
+为什么重要：解禁会改变可交易股份供给，但不自动改变盈利能力或估值合理性。
+证据：[Bloomberg 条目](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWZkMmUtYlcxUnd3VllodkJEOVpaTklMSXUyLUxWekdvd1RlTHB1YUZtN0x4ZFdsYWlGX1YzbkQ3RkM5VlpkS1dfV3IyMFRxVVd5ZVI5bERObThTWWs1SUIzTHE1S0dUb1Y4cDRaN25iVzFuN3FxZEc2YnJCTjZPUzhLYUtnVFVub2pLMHM0NnVyQjluX29GNjR6M3VrTGptUEV4N2QtVm1JMHdxdXY0X1NfOA?oc=5)。
